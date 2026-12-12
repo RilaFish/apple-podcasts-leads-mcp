@@ -87,9 +87,16 @@ node bin/cli.mjs --apple-url "https://podcasts.apple.com/us/podcast/id916927819"
 npm test
 ```
 
-## Links & Related MCP Servers
+## Links & Related B2B MCP Servers
 
 - **GitHub Repository:** <https://github.com/RilaFish/apple-podcasts-leads-mcp>
 - **Apify Store Actor:** <https://apify.com/rilafish/apple-podcasts-leads-mcp>
 - **Hosted MCP Endpoint:** `https://mcp.apify.com/?actors=rilafish/apple-podcasts-leads-mcp`
-- **More by RilaFish — US Federal Contracts & Grants (SAM.gov + Grants.gov) MCP:** [Apify Store](https://apify.com/rilafish/us-federal-contracts-grants-mcp) · [GitHub](https://github.com/RilaFish/us-federal-contracts-grants-mcp)
+
+### Related B2B MCP Servers & Data Tools
+
+| Product | Pricing | Apify Store | GitHub MCP Repo |
+| --- | --- | --- | --- |
+| **US Federal Contracts & Grants MCP (SAM.gov + Grants.gov)** | `$2.50 / 1K opportunities` | [Apify Store](https://apify.com/rilafish/us-federal-contracts-grants-mcp) | [GitHub](https://github.com/RilaFish/us-federal-contracts-grants-mcp) |
+| **Apple Podcasts Leads & Host Emails MCP** | `$4.00 / 1K verified leads` | [Apify Store](https://apify.com/rilafish/apple-podcasts-leads-mcp) | [GitHub](https://github.com/RilaFish/apple-podcasts-leads-mcp) |
+| **UK Companies House KYB, Directors & Beneficial Owners MCP** | `$3.00 / 1K enriched companies` | [Apify Store](https://apify.com/rilafish/uk-companies-house-leads-mcp) | [GitHub](https://github.com/RilaFish/uk-companies-house-leads-mcp) |
