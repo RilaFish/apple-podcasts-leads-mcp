@@ -1,0 +1,95 @@
+# Apple Podcasts Leads, Host Emails & Guest Outreach MCP
+
+[![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](./LICENSE)
+[![Apify Actor](https://img.shields.io/badge/Apify-rilafish%2Fapple--podcasts--leads--mcp-purple)](https://apify.com/rilafish/apple-podcasts-leads-mcp)
+
+Zero-dependency **Model Context Protocol (MCP) Server & CLI Connector Kit** for discovering active Apple Podcasts, extracting verified host/booking emails, analyzing RSS publishing cadence, and qualifying guest-interview & sponsor-ready shows.
+
+Powered by the hosted Apify Actor: **[`rilafish/apple-podcasts-leads-mcp`](https://apify.com/rilafish/apple-podcasts-leads-mcp)**.
+
+---
+
+## Option 1: Hosted Streamable-HTTP MCP (Zero Install — Recommended)
+
+Add to **Cursor**, **Claude**, **Windsurf**, **VS Code**, or any MCP-compatible client:
+
+```json
+{
+  "mcpServers": {
+    "apple-podcasts-leads": {
+      "url": "https://mcp.apify.com/?actors=rilafish/apple-podcasts-leads-mcp",
+      "headers": {
+        "Authorization": "Bearer YOUR_APIFY_TOKEN"
+      }
+    }
+  }
+}
+```
+
+## Option 2: Local Stdio MCP Server (Zero Dependencies)
+
+```json
+{
+  "mcpServers": {
+    "apple-podcasts-leads": {
+      "command": "node",
+      "args": ["./bin/cli.mjs", "--mcp"],
+      "env": {
+        "APIFY_TOKEN": "YOUR_APIFY_TOKEN"
+      }
+    }
+  }
+}
+```
+
+## Option 3: CLI Usage
+
+```bash
+export APIFY_TOKEN="YOUR_APIFY_TOKEN"
+
+# Find 10 active B2B SaaS & AI startup podcasts with verified host emails
+node bin/cli.mjs --search "B2B SaaS,AI startup" --only-with-email --max-items 10
+
+# Filter for guest-interview podcasts only
+node bin/cli.mjs --search "SaaS founders" --only-with-email --only-accepts-guests --max-items 10
+
+# Enrich a specific Apple Podcasts URL
+node bin/cli.mjs --apple-url "https://podcasts.apple.com/us/podcast/id916927819"
+```
+
+---
+
+## Available MCP Tool: `search_podcast_leads`
+
+| Parameter | Type | Default | Description |
+| --- | --- | --- | --- |
+| `keywords` | `string[]` | — | Apple Podcasts search queries (auto-deduplicated) |
+| `country` | `string` | `"us"` | 2-letter ISO Apple store country code |
+| `genreId` | `string` | — | Optional Apple Podcasts numeric genre ID (`1321` Business, `1493` Entrepreneurship, `1318` Technology) |
+| `applePodcastUrls` | `string[]` | — | Direct Apple Podcasts URLs or numeric IDs |
+| `rssUrls` | `string[]` | — | Direct podcast RSS XML feed URLs |
+| `onlyWithEmail` | `boolean` | `true` | Only deliver & pay for leads with an extracted contact email |
+| `preferDirectEmailOnly` | `boolean` | `false` | Exclude generic hosting relays (`@anchor.fm`, `noreply@`, `podcast@substack.com`) |
+| `onlyActive` | `boolean` | `true` | Exclude podfaded shows older than `activeWithinDays` |
+| `activeWithinDays` | `integer` | `90` | Active recency window in days |
+| `onlyAcceptsGuests` | `boolean` | `false` | Require guest-interview signals in recent episodes |
+| `enrichWebsiteContacts` | `boolean` | `true` | Fast 1-hop homepage lookup for dedicated domains lacking a direct RSS email |
+| `maxItems` | `integer` | `10` | Maximum qualified leads to return |
+
+## Pay-Per-Event Pricing
+
+- **$0.004 / qualified lead delivered** (**$4.00 / 1,000 enriched podcast leads**).
+- `$0.00` for zero results, filtered-out shows without email (`onlyWithEmail: true`), podfaded shows (`onlyActive: true`), or skipped duplicates (`onlyNew: true`).
+
+## Testing
+
+```bash
+npm test
+```
+
+## Links & Related MCP Servers
+
+- **GitHub Repository:** <https://github.com/RilaFish/apple-podcasts-leads-mcp>
+- **Apify Store Actor:** <https://apify.com/rilafish/apple-podcasts-leads-mcp>
+- **Hosted MCP Endpoint:** `https://mcp.apify.com/?actors=rilafish/apple-podcasts-leads-mcp`
+- **More by RilaFish — US Federal Contracts & Grants (SAM.gov + Grants.gov) MCP:** [Apify Store](https://apify.com/rilafish/us-federal-contracts-grants-mcp) · [GitHub](https://github.com/RilaFish/us-federal-contracts-grants-mcp)

@@ -1,0 +1,26 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.RilaFish/apple-podcasts-leads-mcp",
+  "title": "Apple Podcasts Leads, Host Emails & Guest Outreach MCP",
+  "description": "Discover active Apple Podcasts by niche keywords, URLs, or RSS feeds with verified host emails, cadence, and guest-interview signals.",
+  "version": "1.0.0",
+  "websiteUrl": "https://apify.com/rilafish/apple-podcasts-leads-mcp",
+  "repository": {
+    "url": "https://github.com/RilaFish/apple-podcasts-leads-mcp",
+    "source": "github"
+  },
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://mcp.apify.com/?actors=rilafish/apple-podcasts-leads-mcp",
+      "headers": [
+        {
+          "name": "Authorization",
+          "description": "Apify API token in the format: Bearer YOUR_APIFY_TOKEN",
+          "isRequired": true,
+          "isSecret": true
+        }
+      ]
+    }
+  ]
+}

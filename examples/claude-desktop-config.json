@@ -1,0 +1,11 @@
+{
+  "mcpServers": {
+    "apple-podcasts-leads": {
+      "command": "node",
+      "args": ["/path/to/apple-podcasts-leads-mcp/bin/cli.mjs", "--mcp"],
+      "env": {
+        "APIFY_TOKEN": "YOUR_APIFY_TOKEN"
+      }
+    }
+  }
+}

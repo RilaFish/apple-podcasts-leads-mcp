@@ -1,0 +1,37 @@
+{
+  "name": "apple-podcasts-leads-mcp",
+  "version": "1.0.0",
+  "description": "Zero-dependency CLI & Stdio MCP Server for Apple Podcasts Leads, Verified Host Emails, RSS Cadence & Guest-Outreach Intelligence (powered by Apify).",
+  "type": "module",
+  "license": "MIT",
+  "author": "RilaFish",
+  "bin": {
+    "podcast-leads-mcp": "bin/cli.mjs"
+  },
+  "scripts": {
+    "start": "node bin/cli.mjs --mcp",
+    "test": "node --test tests/*.test.js"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/RilaFish/apple-podcasts-leads-mcp.git"
+  },
+  "homepage": "https://apify.com/rilafish/apple-podcasts-leads-mcp",
+  "bugs": {
+    "url": "https://github.com/RilaFish/apple-podcasts-leads-mcp/issues"
+  },
+  "keywords": [
+    "mcp",
+    "mcp-server",
+    "model-context-protocol",
+    "apple-podcasts",
+    "podcast-leads",
+    "podcast-emails",
+    "guest-outreach",
+    "rss-scraper",
+    "apify"
+  ]
+}

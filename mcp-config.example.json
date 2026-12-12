@@ -1,0 +1,10 @@
+{
+  "mcpServers": {
+    "apple-podcasts-leads": {
+      "url": "https://mcp.apify.com/?actors=rilafish/apple-podcasts-leads-mcp",
+      "headers": {
+        "Authorization": "Bearer YOUR_APIFY_TOKEN"
+      }
+    }
+  }
+}
