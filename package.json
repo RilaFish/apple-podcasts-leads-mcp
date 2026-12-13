@@ -1,5 +1,6 @@
 {
   "name": "apple-podcasts-leads-mcp",
+  "mcpName": "io.github.RilaFish/apple-podcasts-leads-mcp",
   "version": "1.0.0",
   "description": "Zero-dependency CLI & Stdio MCP Server for Apple Podcasts Leads, Verified Host Emails, RSS Cadence & Guest-Outreach Intelligence (powered by Apify).",
   "type": "module",
@@ -8,6 +9,15 @@
   "bin": {
     "podcast-leads-mcp": "bin/cli.mjs"
   },
+  "files": [
+    "bin",
+    "examples",
+    "glama.json",
+    "LICENSE",
+    "mcp-config.example.json",
+    "README.md",
+    "server.json"
+  ],
   "scripts": {
     "start": "node bin/cli.mjs --mcp",
     "test": "node --test tests/*.test.js"

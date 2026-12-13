@@ -2,7 +2,7 @@
   "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
   "name": "io.github.RilaFish/apple-podcasts-leads-mcp",
   "title": "Apple Podcasts Leads, Host Emails & Guest Outreach MCP",
-  "description": "Discover active Apple Podcasts by niche keywords, URLs, or RSS feeds with verified host emails, cadence, and guest-interview signals.",
+  "description": "Discover active Apple Podcasts with verified host emails, RSS cadence, and guest-outreach signals.",
   "version": "1.0.0",
   "websiteUrl": "https://apify.com/rilafish/apple-podcasts-leads-mcp",
   "repository": {

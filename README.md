@@ -2,6 +2,7 @@
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](./LICENSE)
 [![Apify Actor](https://img.shields.io/badge/Apify-rilafish%2Fapple--podcasts--leads--mcp-purple)](https://apify.com/rilafish/apple-podcasts-leads-mcp)
+[![Glama MCP Server](https://glama.ai/mcp/servers/RilaFish/apple-podcasts-leads-mcp/badge)](https://glama.ai/mcp/servers/RilaFish/apple-podcasts-leads-mcp)
 
 Zero-dependency **Model Context Protocol (MCP) Server & CLI Connector Kit** for discovering active Apple Podcasts, extracting verified host/booking emails, analyzing RSS publishing cadence, and qualifying guest-interview & sponsor-ready shows.
 
@@ -26,14 +27,14 @@ Add to **Cursor**, **Claude**, **Windsurf**, **VS Code**, or any MCP-compatible 
 }
 ```
 
-## Option 2: Local Stdio MCP Server (Zero Dependencies)
+## Option 2: Local Stdio MCP Server (Zero Dependencies via `npx`)
 
 ```json
 {
   "mcpServers": {
     "apple-podcasts-leads": {
-      "command": "node",
-      "args": ["./bin/cli.mjs", "--mcp"],
+      "command": "npx",
+      "args": ["-y", "github:RilaFish/apple-podcasts-leads-mcp", "--mcp"],
       "env": {
         "APIFY_TOKEN": "YOUR_APIFY_TOKEN"
       }
@@ -42,19 +43,19 @@ Add to **Cursor**, **Claude**, **Windsurf**, **VS Code**, or any MCP-compatible 
 }
 ```
 
-## Option 3: CLI Usage
+## Option 3: CLI Usage (Zero Clone via `npx`)
 
 ```bash
 export APIFY_TOKEN="YOUR_APIFY_TOKEN"
 
 # Find 10 active B2B SaaS & AI startup podcasts with verified host emails
-node bin/cli.mjs --search "B2B SaaS,AI startup" --only-with-email --max-items 10
+npx -y github:RilaFish/apple-podcasts-leads-mcp --search "B2B SaaS,AI startup" --only-with-email --max-items 10
 
 # Filter for guest-interview podcasts only
-node bin/cli.mjs --search "SaaS founders" --only-with-email --only-accepts-guests --max-items 10
+npx -y github:RilaFish/apple-podcasts-leads-mcp --search "SaaS founders" --only-with-email --only-accepts-guests --max-items 10
 
 # Enrich a specific Apple Podcasts URL
-node bin/cli.mjs --apple-url "https://podcasts.apple.com/us/podcast/id916927819"
+npx -y github:RilaFish/apple-podcasts-leads-mcp --apple-url "https://podcasts.apple.com/us/podcast/id916927819"
 ```
 
 ---
@@ -86,6 +87,13 @@ node bin/cli.mjs --apple-url "https://podcasts.apple.com/us/podcast/id916927819"
 ```bash
 npm test
 ```
+
+## Try Online on Glama
+
+View this server on the [Glama MCP Directory](https://glama.ai/mcp/servers/RilaFish/apple-podcasts-leads-mcp) where you can:
+
+- browse the server's tools and check its quality score
+- test the server online using [MCP Inspector](https://glama.ai/mcp/inspector)
 
 ## Links & Related B2B MCP Servers
 
