@@ -8,6 +8,8 @@ Zero-dependency **Model Context Protocol (MCP) Server & CLI Connector Kit** for 
 
 Powered by the hosted Apify Actor: **[`rilafish/apple-podcasts-leads-mcp`](https://apify.com/rilafish/apple-podcasts-leads-mcp)**.
 
+![Apple Podcasts Leads and Host Emails MCP Preview](https://rilafish.github.io/assets/previews/apple-podcasts-leads-mcp-preview.png)
+
 ---
 
 ## Option 1: Hosted Streamable-HTTP MCP (Zero Install — Recommended)
